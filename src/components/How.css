@@ -1,0 +1,6 @@
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 4vw, 64px); margin-top: 56px; }
+.step { border-top: 1px solid var(--line); padding-top: 22px; }
+.stepn { font-size: clamp(64px, 8vw, 104px); font-weight: 200; line-height: 1; letter-spacing: -.04em; color: var(--kk); margin-bottom: 22px; }
+.step h3 { font-size: 24px; font-weight: 400; margin-bottom: 8px; }
+.step p { color: var(--ink2); max-width: 22em; }
+@media (max-width: 800px) { .steps { grid-template-columns: 1fr; } }

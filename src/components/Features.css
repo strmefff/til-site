@@ -1,0 +1,9 @@
+.rows { margin-top: 56px; border-bottom: 1px solid var(--line); }
+.row {
+  display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px 48px; align-items: baseline;
+  padding: 30px 0; border-top: 1px solid var(--line);
+}
+.row h3 { font-size: clamp(24px, 2.6vw, 32px); font-weight: 300; letter-spacing: -.01em; transition: color .35s var(--ease), transform .5s var(--ease); }
+.row p { color: var(--ink2); max-width: 32em; }
+.row:hover h3 { color: var(--kk); transform: translateX(10px); }
+@media (max-width: 720px) { .row { grid-template-columns: 1fr; gap: 8px; } }

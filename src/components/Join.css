@@ -1,0 +1,10 @@
+.join-h { font-size: clamp(40px, 7vw, 96px); font-weight: 200; line-height: 1.02; letter-spacing: -.035em; max-width: 11em; }
+.form { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-end; margin-top: 44px; max-width: 640px; }
+.inp {
+  flex: 1 1 260px; min-width: 0; background: transparent; border: 0; border-bottom: 1px solid var(--ink2); border-radius: 0;
+  color: var(--ink); font: inherit; font-size: 18px; padding: 12px 2px; outline: none; transition: border-color .3s, box-shadow .3s;
+}
+.inp:focus { border-bottom-color: var(--kk); box-shadow: 0 1px 0 0 var(--kk); }
+.inp::placeholder { color: var(--ink2); opacity: .7; }
+.err { color: var(--err); font-size: 15px; margin-top: 14px; }
+.ok { font-size: clamp(24px, 3vw, 34px); font-weight: 300; color: var(--kk); margin-top: 44px; }

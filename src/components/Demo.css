@@ -1,0 +1,36 @@
+.demo { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
+.tabs { display: flex; flex-direction: column; margin-top: 36px; border-top: 1px solid var(--line); max-width: 360px; }
+.tab {
+  position: relative; appearance: none; background: transparent; border: 0; border-bottom: 1px solid var(--line);
+  text-align: left; font: inherit; font-size: 20px; font-weight: 300; color: var(--ink2);
+  padding: 14px 0; cursor: pointer; transition: color .3s, padding-left .4s var(--ease);
+}
+.tab:hover { color: var(--ink); }
+.tab[aria-selected="true"] { color: var(--ink); padding-left: 24px; }
+.tab::before {
+  content: ""; position: absolute; left: 0; top: 50%; width: 10px; height: 10px; border-radius: 50%;
+  background: var(--gold); transform: translateY(-50%) scale(0); transition: transform .4s var(--ease);
+}
+.tab[aria-selected="true"]::before { transform: translateY(-50%) scale(1); }
+.stage { min-height: 380px; display: flex; flex-direction: column; }
+.dir { display: flex; align-items: center; gap: 14px; color: var(--ink2); font-size: 15px; margin-bottom: 30px; }
+.swap {
+  width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: transparent; color: var(--ink);
+  display: grid; place-items: center; cursor: pointer; transition: transform .6s var(--ease), border-color .3s;
+}
+.swap:hover { border-color: var(--ink); }
+.swap.flip { transform: rotate(180deg); }
+.lab { font-size: 13px; color: var(--ink2); margin-bottom: 6px; }
+.ltx { font-size: clamp(24px, 3.2vw, 38px); font-weight: 300; line-height: 1.25; letter-spacing: -.015em; }
+.ltx.en { color: var(--ink); }
+.ltx.kk { color: var(--kk); }
+.hr { height: 1px; background: var(--line); margin: 28px 0; position: relative; overflow: hidden; }
+.hr::after { content: ""; position: absolute; inset: 0; background: var(--gold); transform: scaleX(0); transform-origin: left; animation: draw .9s var(--ease) forwards; }
+.meta { margin-top: auto; padding-top: 32px; display: flex; justify-content: space-between; align-items: center; gap: 12px; color: var(--ink2); font-size: 15px; }
+@media (max-width: 900px) {
+  .demo { grid-template-columns: 1fr; }
+  .tabs { flex-direction: row; flex-wrap: wrap; gap: 4px 26px; border-top: 0; margin-top: 24px; max-width: none; }
+  .tab { border-bottom: 0; font-size: 18px; padding: 6px 0; }
+  .tab[aria-selected="true"] { padding-left: 20px; }
+  .stage { min-height: 0; }
+}

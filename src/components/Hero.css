@@ -1,0 +1,26 @@
+.hero { padding: clamp(36px, 6vw, 80px) 0 clamp(64px, 9vw, 120px); overflow: hidden; }
+.kicker { color: var(--ink2); font-size: 15px; max-width: 42em; }
+.morph { margin-top: clamp(24px, 4vw, 52px); }
+.lg { display: block; color: var(--ink2); font-size: 14px; height: 1.6em; animation: fadeUp .6s var(--ease) both; }
+.mw {
+  display: block; white-space: nowrap; min-height: 1.2em;
+  font-size: clamp(64px, 14vw, 196px); font-weight: 200; line-height: 1.12; letter-spacing: -.04em;
+  color: var(--ink); transition: color .4s;
+}
+.morph.kk .mw { color: var(--kk); }
+.ch { display: inline-block; animation: letterIn .9s var(--ease) both; }
+.u {
+  text-decoration: underline; text-decoration-color: var(--gold);
+  text-decoration-thickness: .035em; text-underline-offset: .1em;
+}
+.legend { display: flex; align-items: center; gap: 12px; margin-top: 10px; font-size: 14px; color: var(--ink2); }
+.legend i { display: inline-block; width: 26px; height: 3px; border-radius: 2px; background: var(--gold); flex: none; }
+.hero-foot {
+  display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(28px, 5vw, 72px); align-items: end;
+  margin-top: clamp(40px, 6vw, 84px); padding-top: 32px; border-top: 1px solid var(--line);
+}
+.hero-foot h1 { font-size: clamp(30px, 4.2vw, 54px); font-weight: 300; line-height: 1.1; letter-spacing: -.02em; }
+.hero-foot h1 span { display: block; }
+.sub { color: var(--ink2); max-width: 30em; margin-bottom: 26px; }
+.acts { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
+@media (max-width: 860px) { .hero-foot { grid-template-columns: 1fr; align-items: start; } }
